@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Silver's Gym IoT"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#1E293B" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sistema gestione accessi e allenamenti"
+            android:textSize="16sp"
+            android:textColor="#64748B"
+            android:layout_marginBottom="24dp" />
+
+        <EditText
+            android:id="@+id/inputUsername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Username"
+            android:padding="14dp"
+            android:background="#FFFFFF" />
+
+        <EditText
+            android:id="@+id/inputPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:padding="14dp"
+            android:layout_marginTop="12dp"
+            android:background="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LOGIN"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/txtRuolo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Non autenticato"
+            android:textSize="16sp"
+            android:textColor="#0F172A"
+            android:layout_marginTop="18dp" />
+
+        <LinearLayout
+            android:id="@+id/areaUtente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Area Utente"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnMieiDati"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="I miei dati"
+                android:layout_marginTop="10dp" />
+
+            <Button
+                android:id="@+id/btnMieSessioni"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Le mie sessioni" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/areaAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Area Admin"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnAdminUtenti"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gestisci utenti"
+                android:layout_marginTop="10dp" />
+
+            <Button
+                android:id="@+id/btnAdminSessioni"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tutte le sessioni" />
+
+            <Button
+                android:id="@+id/btnNuovoUtente"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nuovo utente" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtRisultato"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Risultati live..."
+            android:textSize="16sp"
+            android:textColor="#0F172A"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+</ScrollView>
